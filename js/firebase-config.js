@@ -17,12 +17,12 @@
    ================================================================ */
 
 const FIREBASE_CONFIG = {
-  apiKey:            "REEMPLAZA_CON_TU_API_KEY",
-  authDomain:        "REEMPLAZA.firebaseapp.com",
-  projectId:         "REEMPLAZA_CON_TU_PROJECT_ID",
-  storageBucket:     "REEMPLAZA.appspot.com",
-  messagingSenderId: "REEMPLAZA_CON_TU_SENDER_ID",
-  appId:             "REEMPLAZA_CON_TU_APP_ID"
+  apiKey:            "AIzaSyBtunoGRj7hisLPZP-4FayveAdk-t_qEP8",
+  authDomain:        "mimenu-a5ddb.firebaseapp.com",
+  projectId:         "mimenu-a5ddb",
+  storageBucket:     "mimenu-a5ddb.firebasestorage.app",
+  messagingSenderId: "54440643032",
+  appId:             "1:54440643032:web:a08adc0fe625e740a50aad"
 };
 
 /* NO MODIFIQUES DEBAJO DE ESTA LÍNEA */
